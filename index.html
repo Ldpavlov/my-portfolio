@@ -1,236 +1,129 @@
-<!DOCTYPE html>
-<html>
+<!doctype html>
+<html lang="bg">
 
 <head>
-    <title>My Portfolio</title>
-    <link rel="icon" href="image/favicon.svg" type="image/x-icon">
-    <meta charset="UTF-8">
+    <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Lato">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-    <link rel="main" href="main.js">
+    <title>Симеон Павлов | Фрийрайд ски</title>
+    <link rel="icon" href="image/favicon.svg">
     <link rel="stylesheet" href="style.css">
+    <script defer src="main.js"></script>
 </head>
 
 <body>
-    <!-- Navbar (sit on top) -->
-    <div class="w3-top">
-        <div class="w3-bar" id="myNavbar">
-            <a class="w3-bar-item w3-button w3-hover-black w3-hide-medium w3-hide-large w3-right"
-                href="javascript:void(0);" onclick="toggleFunction()" title="Toggle Navigation Menu">
-                <i class="fa fa-bars"></i>
-            </a>
-            <a href="#home" class="w3-bar-item w3-button">HOME</a>
-            <a href="#about" class="w3-bar-item w3-button w3-hide-small"><i class="fa fa-user"></i>ABOUT</a>
-            <a href="#portfolio" class="w3-bar-item w3-button w3-hide-small"><i class="fa fa-th"></i>GALERY</a>
-            <a href="#contact" class="w3-bar-item w3-button w3-hide-small"><i class="fa fa-envelope"></i>CONTACT</a>
-            <!-- Language Switch Button -->
-            <a href="javascript:void(0);" class="w3-bar-item w3-button" onclick="switchLanguage()">BG / EN</a>
-
-        </div>
-
-        <!-- Navbar on small screens -->
-        <div id="navDemo" class="w3-bar-block w3-white w3-hide w3-hide-large w3-hide-medium">
-            <a href="#about" class="w3-bar-item w3-button" onclick="toggleFunction()">ABOUT</a>
-            <a href="#portfolio" class="w3-bar-item w3-button" onclick="toggleFunction()">GALERY</a>
-            <a href="#contact" class="w3-bar-item w3-button" onclick="toggleFunction()">CONTACT</a>
-            <a href="#" class="w3-bar-item w3-button">SEARCH</a>
-        </div>
-    </div>
-
-    <!-- First Parallax Image with Logo Text -->
-    <div class="bgimg-1 w3-display-container w3-opacity-min" id="home">
-    </div>
-
-    <!-- Container (About Section) -->
-    <div class="w3-content w3-container w3-padding-64" id="about">
-        <h3 class="w3-center">ABOUT ME</h3>
-        <p id="aboutText">
-        </p>
-        <div class="w3-row">
-            <div class="w3-col m5 w3-center w3-padding-large">
-                <p><b><i class="fa fa-user w3-margin-right"></i>Simeon Pavlov</b></p><br>
-                <img src="image/profile.jpg" class="w3-round w3-image w3-opacity w3-hover-opacity-off" alt="Photo of Me"
-                    width="500" height="333">
+    <a class="skip" href="#main">Към съдържанието</a>
+    <header>
+        <nav class="wrap"><a class="brand" href="#home">Симеон Павлов</a>
+            <div class="links"><a href="#about">За мен</a><a href="#partners">Спонсори</a><a
+                    href="#portfolio">Галерия</a><a href="#contact">Контакт</a></div><a class="language" lang="en"
+                hreflang="en" href="en.html">English</a>
+        </nav>
+    </header>
+    <main id="main">
+        <section class="hero" id="home">
+            <div class="wrap">
+                <p class="eyebrow">Фрийрайд ски / София, България</p>
+                <h1>Симеон<br>Павлов</h1>
+                <p>Аз съм първият български скиор, участвал във Freeride World Tour Challenger. Целта ми е да се
+                    класирам за Freeride World Tour.</p><a class="button" href="#contact">Свържете се с мен ↗</a>
             </div>
-
-            <!-- Hide this text on small devices -->
-            <div class="w3-col m6 w3-hide-small w3-padding-large">
-                <p id="aboutText2"></p>
-            </div>
-        </div>
-    </div>
-
-    <div class="w3-row w3-center w3-dark-grey w3-padding-16">
-        <div class="w3-third w3-section">
-            <span class="w3-xlarge">10+</span><br>
-            Podiums
-        </div>
-        <div class="w3-third w3-section">
-            <span class="w3-xlarge">50+</span><br>
-            Competitions done
-        </div>
-        <div class="w3-third w3-section">
-            <p>Sponsors</p>
-            <div>
-                <span class="w3-xlarge">
-                    <img src="image/surefoot.png" class="w3-hover-opacity" alt="Surefoot"
-                        style="width:80px; height:auto;">
-                </span>
-                <span class="w3-xlarge">
-                    <img src="image/egt.jpg" class="w3-hover-opacity" alt="EGT Digital"
-                        style="width:80px; height:auto;">
-                </span>
-                <span class="w3-xlarge">
-                    <img src="image/xrescue.jpg" class="w3-hover-opacity" alt="XRescue"
-                        style="width:80px; height:auto;">
-                </span>
-                <span class="w3-xlarge">
-                    <img src="image/sportbox.jpeg" class="w3-hover-opacity" alt="Sport Box Bulgaria"
-                        style="width:80px; height:auto;">
-                </span>
-                <span class="w3-xlarge">
-                    <img src="image/salomon.png" class="w3-hover-opacity" alt="Salomon Bulgaria"
-                        style="width:80px; height:auto;">
-                </span>
-                <span class="w3-xlarge">
-                    <img src="image/freerideteambg.svg" class="w3-hover-opacity" alt="FreerideTeamBG"
-                        style="width:80px; height:auto;">
-                </span>
-            </div>
-        </div>
-    </div>
-
-    <div class="bgimg-2 w3-display-container w3-opacity-min">
-        <div class="w3-display-middle">
-            <span class="w3-xxlarge w3-text-white w3-wide">PORTFOLIO</span>
-        </div>
-    </div>
-
-    <div class="w3-content w3-container w3-padding-56" id="portfolio" style="margin-top: 30px; font-size:medium">
-        <h3 class="w3-center">Future plans</h3>
-        <p class="w3-center" id="futurePlans">
-        </p><br>
-    </div>
-
-    <hr>
-
-    <div class="w3-content w3-container w3-padding-56" id="portfolio">
-        <h3 class="w3-center">Latest Skiing Adventures</h3>
-        <p class="w3-center" id="latest"><em>
-                <br>
-            </em><br>
-        <p class="w3-center" id="clickPicture"></p>
-        </p>
-
-        <div class="w3-row-padding w3-center">
-            <div class="w3-col m3">
-                <img src="image/pic10.jpg" style="width:100%" onclick="onClick(this)" class="w3-hover-opacity"
-                    alt="Backflip of a cliff...one of my favorites photos">
-            </div>
-
-            <div class="w3-col m3">
-                <img src="image/pic5.jpg" style="width:100%" onclick="onClick(this)" class="w3-hover-opacity"
-                    alt="My first victory in ski men category in Bansko 2023">
-            </div>
-
-            <div class="w3-col m3">
-                <img src="image/pic7.jpg" style="width:100%" onclick="onClick(this)" class="w3-hover-opacity"
-                    alt="On the way to mt. Todorka">
-            </div>
-
-            <div class="w3-col m3">
-                <img src="image/pic4.jpg" style="width:100%" onclick="onClick(this)" class="w3-hover-opacity" alt="">
-            </div>
-        </div>
-
-        <div class="w3-row-padding w3-center w3-section">
-            <div class="w3-col m3">
-                <img src="image/pic8.jpg" style="width:100%" onclick="onClick(this)" class="w3-hover-opacity" alt="">
-            </div>
-            <div class="w3-col m3">
-                <img src="image/pic9.jpg" style="width:100%" onclick="onClick(this)" class="w3-hover-opacity" alt="">
-            </div>
-
-            <div class="w3-col m3">
-                <img src="image/pod.jpg" style="width:100%" onclick="onClick(this)" class="w3-hover-opacity"
-                    alt="My first junior title in Andorra 2017">
-            </div>
-            <div class="w3-col m3">
-                <img src="image/pic1.jpg" style="width:100%" onclick="onClick(this)" class="w3-hover-opacity"
-                    alt="Demianitsa valley in Pirin mountainous">
-            </div>
-        </div>
-        <div class="w3-center" style="margin-top: 50px;">
-            <h4>
-                <b><i> Highlights from Our Film: Зима</i></b>
-            </h4>
-            <p style="font-size: small; color: gray;">
-                Please note, the video may take some time to load.
-            </p>
-        </div>
-
-        <div class="w3-center" style="margin-top: 50px;">
-            <h4>
-                <video style="max-width: 100%; height: auto;" controls>
-                    <source src="video/ZimaShortEdit.mp4" type="video/mp4">
-                    Your browser does not support the video tag.
-                </video>
-            </h4>
-        </div>
-
-    </div>
-    <hr>
-
-    <!-- Modal for full size image on click-->
-    <div id="modal01" class="w3-modal w3-black" onclick="this.style.display='none'">
-        <span class="w3-button w3-large w3-black w3-display-topright" title="Close Modal Image"><i
-                class="fa fa-remove"></i></span>
-        <div class="w3-modal-content w3-animate-zoom w3-center w3-transparent w3-padding-64">
-            <img id="img01" class="w3-image">
-            <p id="caption" class="w3-opacity w3-large"></p>
-        </div>
-    </div>
-
-    <!-- Third Parallax Image with Portfolio Text -->
-    <div class="bgimg-3 w3-display-container w3-opacity-min">
-        <div class="w3-display-middle">
-            <span class="w3-xxlarge w3-text-white w3-wide">CONTACT</span>
-        </div>
-    </div>
-
-    <!-- Container (Contact Section) -->
-    <div class="w3-content w3-container w3-padding-64" id="contact">
-        <h3 class="w3-center">CONTACT</h3>
-        <p class="w3-center"><em>I'd love your feedback!</em></p>
-
-        <div class="w3-center">
-            <div class="w3-center">
-                <div class="w3-large w3-margin-bottom">
-                    <i class="fa fa-map-marker fa-fw w3-hover-text-black w3-xlarge w3-margin-right"></i> Sofia, BG<br>
-                    <i class="fa fa-envelope fa-fw w3-hover-text-black w3-xlarge w3-margin-right"></i> Email:
-                    simeonpavlov07@gmail.com<br>
+        </section>
+        <div class="stats">
+            <dl class="wrap">
+                <!-- <div>
+                    <dt>Място в Challenger</dt>
+                    <dd>14</dd>
+                </div> -->
+                <div>
+                    <dt>Място в Challenger · 2026</dt>
+                    <dd>18</dd>
                 </div>
+                <div>
+                    <dt>Подиума</dt>
+                    <dd>10+</dd>
+                </div>
+                <div>
+                    <dt>Състезания</dt>
+                    <dd>60+</dd>
+                </div>
+            </dl>
+        </div>
+        <section class="wrap profile" id="about"><img src="image/profile.jpg" alt="Симеон Павлов" loading="lazy">
+            <div>
+                <h2>За мен</h2>
+
+                <p>
+                    Израснах в София и благодарение на родителите си се качих на ски още на четири години.
+                    На 15 участвах в първото си състезание по фрийрайд, а на 17 спечелих първата си
+                    юношеска титла. При мъжете спечелих два пъти поред тризвездното състезание в Банско
+                    и няколко пъти завърших в първата десетка на четиризвездни състезания.
+                </p>
+
+                <p>
+                    С резултатите си в състезанията от сериите FWT Qualifier си спечелих място във
+                    FWT Challenger. Това е последният квалификационен етап по пътя към професионалния
+                    Freeride World Tour. За сезон 2026 само 24 скиори в категорията при мъжете се
+                    класираха за Challenger чрез ранглистата на регион Европа–Азия–Океания.
+                </p>
+
+                <p>
+                    През 2026 г. завърших седми на старта в Нендаз, Швейцария, и 18-и в крайното
+                    класиране за региона. Сега се подготвям за третия си сезон в Challenger с целта
+                    да стана първият български скиор, който се класира за професионалния Freeride World Tour.
+                </p>
+
+                <p>
+                    През лятото сменям ските с планински велосипед. Имам национални титли по фрийрайд
+                    ски и ендуро колоездене, както и 24-то място в състезание от световните ендуро серии.
+                </p>
             </div>
-        </div>
-    </div>
-
-    <!-- Footer -->
-    <footer class="w3-center w3-black w3-padding-64 w3-opacity w3-hover-opacity-off">
-
-        <div class="w3-xlarge w3-section">
-            <div class="tooltip"><a href="https://www.facebook.com/simeon.pavlov.75"
-                    class="fa fa-facebook-official w3-hover-opacity"></a><span class="tooltiptext">Facebook</span></div>
-            <div class="tooltip"><a href="https://www.instagram.com/ldpavlov/"
-                    class="fa fa-instagram w3-hover-opacity"></a><span class="tooltiptext">Instagram</span></div>
-            <div class="tooltip"><a href="https://www.freerideworldtour.com/qualifier/riders/simeon-pavlov/?season=2026"
-                    class="fa fa-bars w3-hover-opacity"></a><span class="tooltiptext">Freeride Tour Profile</span></div>
-        </div>
-        <p>Powered by <a href="https://freerideteambg.com" title="freerideteambg.com" target="_blank"
-                class="w3-hover-text-green"><em>freerideteambg.com</em></a></p>
-    </footer>
-    <script src="main.js"></script>
+        </section>
+        <section class="band" id="partners">
+            <div class="wrap">
+                <h2>Спонсори</h2>
+                <ul>
+                    <li><img src="image/surefoot.png" alt="" loading="lazy"><span>Surefoot</span></li>
+                    <li><img src="image/egt.jpg" alt="" loading="lazy"><span>EGT Digital</span></li>
+                    <li><img src="image/xrescue.jpg" alt="" loading="lazy"><span>XRescue</span></li>
+                    <li><img src="image/sportbox.jpeg" alt="" loading="lazy"><span>Sport Box Bulgaria</span></li>
+                    <li><img src="image/salomon.png" alt="" loading="lazy"><span>Salomon Bulgaria</span></li>
+                    <li><img src="image/freerideteambg.svg" alt="" loading="lazy"><span>FreerideTeamBG</span></li>
+                </ul>
+            </div>
+        </section>
+        <section class="wrap" id="portfolio">
+            <h2>Галерия</h2>
+            <div class="grid"><a class="photo" href="image/pic4.jpg"><img src="image/pic4.jpg" alt=""
+                        loading="lazy"></a>
+                <a class="photo" href="image/pic5.jpg"><img src="image/pic5.jpg" alt="" loading="lazy"></a>
+                <a class="photo" href="image/pic7.jpg"><img src="image/pic7.jpg" alt="" loading="lazy"></a>
+                <a class="photo" href="image/pic4.jpg"><img src="image/pic4.jpg" alt="" loading="lazy"></a>
+                <a class="photo" href="image/pic8.jpg"><img src="image/pic8.jpg" alt="" loading="lazy"></a>
+                <a class="photo" href="image/pic9.jpg"><img src="image/pic9.jpg" alt="" loading="lazy"></a>
+                <a class="photo" href="image/pod.jpg"><img src="image/pod.jpg" alt="" loading="lazy"></a>
+                <a class="photo" href="image/pic1.jpg"><img src="image/pic1.jpg" alt="" loading="lazy"></a>
+            </div>
+            <h3>На екран · Зима</h3>
+            <p>Участвах в „Зима“, ски филм, заснет в България. Гледайте откъса тук или целия филм във Vimeo.</p><video
+                controls preload="none" poster="image/pic2.jpg" src="video/ZimaShortEdit.mp4"></video><a
+                href="https://vimeo.com/656207361">Гледайте „Зима“ във Vimeo ↗</a>
+        </section>
+        <section class="contact" id="contact">
+            <div class="wrap">
+                <h2>Партньорство</h2>
+                <p>Търся партньори за участията си в Challenger в Алпите и за снимки в българските планини. Ако някой от
+                    тези проекти е близък до вашата марка, пишете ми.</p><a class="button"
+                    href="mailto:simeonpavlov07@gmail.com">simeonpavlov07@gmail.com ↗</a>
+            </div>
+        </section>
+    </main>
+    <footer class="wrap"><a href="https://www.facebook.com/simeon.pavlov.75">Facebook</a><a
+            href="https://www.instagram.com/ldpavlov/">Instagram</a><a
+            href="https://www.freerideworldtour.com/qualifier/riders/simeon-pavlov/?season=2026">Профил във FWT</a><a
+            href="https://freerideteambg.com">FreerideTeamBG</a></footer>
+    <dialog aria-labelledby="caption"><button type="button" autofocus>Затвори ×</button><img alt="">
+        <p id="caption"></p>
+    </dialog>
 </body>
 
 </html>
