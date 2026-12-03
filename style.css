@@ -1,122 +1,280 @@
-body,
-h1,
-h2,
-h3,
-h4,
-h5,
-h6 {
-    font-family: "Lato", sans-serif;
+:root {
+    --ink: #102c32;
+    --snow: #f7f8f3;
+    --lime: #d7ed7b;
+    font: 105%/1.6 system-ui, sans-serif;
+    color: var(--ink);
+    background: var(--snow);
+}
+
+* {
+    box-sizing: border-box;
 }
 
 body,
-html {
-    height: 100%;
-    color: #777;
-    line-height: 1.8;
-}
-
-/* Create a Parallax Effect */
-.bgimg-1,
-.bgimg-2,
-.bgimg-3 {
-    background-attachment: fixed;
-    background-position: center;
-    background-repeat: no-repeat;
-    background-size: cover;
-}
-
-/* First image (Logo. Full height) */
-.bgimg-1 {
-    background-image: url('image/pic10.jpg');
-    min-height: 100%;
-}
-
-/* Second image (Portfolio) */
-.bgimg-2 {
-    background-image: url("image/pic2.jpg");
-    min-height: 400px;
-}
-
-/* Third image (Contact) */
-.bgimg-3 {
-    background-image: url("image/pic1.jpg");
-    min-height: 400px;
-}
-
-.w3-wide {
-    letter-spacing: 10px;
-}
-
-.w3-hover-opacity {
-    cursor: pointer;
-}
-
-/* Turn off parallax scrolling for tablets and phones */
-@media only screen and (max-device-width: 1600px) {
-
-    .bgimg-1,
-    .bgimg-2,
-    .bgimg-3 {
-        background-attachment: scroll;
-        min-height: 400px;
-    }
-}
-
-.tooltip {
-    position: relative;
-    display: inline-block;
-    border-bottom: 1px dotted black;
-}
-
-.tooltip .tooltiptext {
-    font-size: 16px;
-    visibility: hidden;
-    width: 120px;
-    background-color: black;
-    color: rgb(201, 198, 198);
-    text-align: center;
-    border-radius: 6px;
-    padding: 5px 0;
-
-    /* Position the tooltip */
-    position: absolute;
-    z-index: 1;
-    bottom: 100%;
-    left: 50%;
-    margin-left: -60px;
-}
-
-.tooltip:hover .tooltiptext {
-    visibility: visible;
-}
-
+dl,
+dd,
 ul {
-    list-style-type: none;
     margin: 0;
-    padding: 0;
-    overflow: hidden;
-    background-color: #333;
-    position: fixed;
-    top: 0;
-    width: 100%;
 }
 
-li {
-    float: left;
+a {
+    color: inherit;
+    text-underline-offset: .25em;
 }
 
-li a {
-    display: inline;
+a:hover {
+    text-decoration: underline;
+}
+
+:focus-visible {
+    outline: 3px solid #e07712;
+    outline-offset: 3px;
+}
+
+.wrap {
+    width: min(1120px, 90%);
+    margin-inline: auto;
+}
+
+header,
+.contact {
     color: white;
-    text-align: center;
-    padding: 14px 16px;
+    background: var(--ink);
+}
+
+nav,
+.links,
+footer {
+    display: flex;
+    align-items: center;
+    gap: clamp(.8rem, 3vw, 2rem);
+}
+
+nav {
+    min-height: 4rem;
+    flex-wrap: wrap;
+    padding-block: .7rem;
+}
+
+nav a {
     text-decoration: none;
 }
 
-li a:hover:not(.active) {
-    background-color: #111;
+.brand {
+    font-weight: 800;
+    margin-right: auto;
 }
 
-.active {
-    background-color: #04AA6D;
+.language {
+    color: var(--lime);
+}
+
+.skip {
+    position: absolute;
+    translate: 0 -150%;
+    padding: .6rem;
+    background: white;
+    z-index: 1;
+}
+
+.skip:focus {
+    translate: 0;
+}
+
+.hero {
+    background: linear-gradient(90deg, rgb(9 29 36 / .92), rgb(9 29 36 / .68) 52%, transparent), url("image/pic4.jpg") center 42% / cover, #23474f;
+    color: white;
+    padding-block: clamp(4rem, 9vw, 9rem);
+}
+
+.hero p,
+.contact p {
+    max-width: 46ch;
+}
+
+.eyebrow {
+    color: var(--lime);
+    font-size: .85rem;
+    font-weight: 750;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+}
+
+h1,
+h2,
+h3 {
+    line-height: 1.04;
+    letter-spacing: -.04em;
+    margin: 0 0 .45em;
+}
+
+h1 {
+    font-size: clamp(3rem, 8vw, 7rem);
+}
+
+h2 {
+    font-size: clamp(2rem, 5vw, 3.8rem);
+}
+
+h3 {
+    margin-top: 2em;
+    font-size: 2rem;
+}
+
+.button {
+    display: inline-block;
+    padding: .75rem 1.1rem;
+    margin-top: .5rem;
+    border-radius: .25rem;
+    background: var(--lime);
+    color: var(--ink);
+    font-weight: 700;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+}
+
+.stats {
+    background: #dfe9e5;
+}
+
+dl {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: .75rem;
+    padding-block: 1.5rem;
+}
+
+dl div {
+    display: flex;
+    flex-direction: column-reverse;
+    justify-content: end;
+}
+
+dd {
+    font-size: clamp(2rem, 4vw, 3.5rem);
+    font-weight: 800;
+    line-height: 1.1;
+}
+
+dt {
+    font-size: .88rem;
+}
+
+section:not(.hero) {
+    padding-block: clamp(3rem, 6vw, 6rem);
+}
+
+.profile {
+    display: grid;
+    grid-template-columns: 2fr 3fr;
+    align-items: center;
+    gap: 6%;
+}
+
+.profile img,
+.photo img {
+    width: 100%;
+    aspect-ratio: 4/3;
+    object-fit: cover;
+    background: #dfe9e5;
+}
+
+.band {
+    background: white;
+}
+
+.band ul {
+    padding: 0;
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(125px, 1fr));
+    gap: 1rem;
+}
+
+.band li {
+    text-align: center;
+    font-size: .9rem;
+}
+
+.band img {
+    display: block;
+    width: 100%;
+    height: 75px;
+    object-fit: contain;
+    padding: .6rem;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.25rem;
+}
+
+.photo {
+    font-size: .9rem;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+video {
+    display: block;
+    width: min(100%, 48rem);
+    aspect-ratio: 16/9;
+    background: #102c32;
+    margin-block: 1rem;
+}
+
+footer {
+    flex-wrap: wrap;
+    padding-block: 2rem;
+    font-size: .85rem;
+}
+
+dialog {
+    border: 0;
+    max-width: 94vw;
+    background: var(--ink);
+    color: white;
+    text-align: center;
+}
+
+dialog::backdrop {
+    background: #08191de8;
+}
+
+dialog img {
+    display: block;
+    max-width: 100%;
+    max-height: 70vh;
+    margin: auto;
+}
+
+dialog button {
+    display: block;
+    margin: 0 0 .75rem auto;
+    font: inherit;
+    cursor: pointer;
+}
+
+@media (max-width: 700px) {
+    .links {
+        order: 1;
+        width: 100%;
+        flex-wrap: wrap;
+        font-size: .88rem;
+    }
+
+    .profile {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+
+    .grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero {
+        background-image: linear-gradient(90deg, #091d24ed, #091d24bf), url("image/pic4.jpg");
+    }
 }
